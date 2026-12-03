@@ -1,6 +1,5 @@
-<img align="right" width="145" src="https://raw.githubusercontent.com/caloykey/bernardino-portfolio-ex2/main/assets/images/portrait-small.webp" alt="Caloy holding his violin">
 
-Caloy.
+caloy.
 
 computer science student at the University of the Philippines Los Baños
 
